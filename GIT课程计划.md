@@ -8,6 +8,10 @@
 
 3 客户端软件下载，安装gitdesktop 克隆 仓库
 
+    http://desktop.github.com
+
+   \\166.111.198.40\share
+
 ##Git 术语
 
 术语	定义
