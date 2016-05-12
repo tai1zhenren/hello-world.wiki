@@ -49,3 +49,6 @@ trygit
 
 http://try.github.io/
 
+guides
+
+https://guides.github.com/
