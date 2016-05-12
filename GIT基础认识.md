@@ -13,3 +13,5 @@ Welcome to the hello-world wiki!
 6 合并pull request
 
 7 介绍几个常用命令
+
+![maindmap][git-maid.jpg]
